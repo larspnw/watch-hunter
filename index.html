@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Watch Hunter Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⌚ Watch Hunter</h1>
+            <p class="subtitle">Tracking luxury watches across the web</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="totalListings">--</div>
+                <div class="stat-label">Active Listings</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="lastUpdated">--</div>
+                <div class="stat-label">Last Scan</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="watchCount">--</div>
+                <div class="stat-label">Watches Tracked</div>
+            </div>
+        </div>
+
+        <div class="watches-section">
+            <h2>🎯 Tracked Watches</h2>
+            <div id="watchesList" class="watches-list"></div>
+        </div>
+
+        <div class="listings-section">
+            <h2>📋 Active Listings</h2>
+            
+            <div class="filter-bar">
+                <label>
+                    Site:
+                    <select id="siteFilter">
+                        <option value="all">All Sites</option>
+                        <option value="ebay">eBay</option>
+                        <option value="chrono24">Chrono24</option>
+                        <option value="reddit">Reddit</option>
+                        <option value="watchfinder">Watchfinder</option>
+                    </select>
+                </label>
+                
+                <label>
+                    Watch:
+                    <select id="watchFilter">
+                        <option value="all">All Watches</option>
+                    </select>
+                </label>
+                
+                <label>
+                    Sort:
+                    <select id="sortBy">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </label>
+            </div>
+            
+            <div id="listingsTable" class="listings-table"></div>
+        </div>
+
+        <footer>
+            <p>Powered by Watch Hunter • Updated every 6 hours</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
